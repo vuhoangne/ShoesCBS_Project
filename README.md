@@ -270,11 +270,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **CYBERSOFT Team**
 - Website: [cybersoft.edu.vn](https://cybersoft.edu.vn)
-- Email: info@cybersoft.edu.vn
-
 ---
 
 <div align="center">
   <h3>🌟 Star this repo if you found it helpful!</h3>
-  <p>Made with ❤️ by CYBERSOFT</p>
+  <p>Made with ❤️ by Hayden</p>
+
 </div>
